@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js / Build
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs & Testing
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+coverage/
+.vitest/
+playwright-report/
+test-results/
+
+# OS / IDE / Agent logs
+.DS_Store
+Thumbs.db
+.waylog/
